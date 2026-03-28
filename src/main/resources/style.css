@@ -1,0 +1,92 @@
+/* --- CONFIGURACIÓN BASE --- */
+.root {
+    -fx-background-color: #f4f7f6; /* Gris muy claro de fondo, profesional */
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* --- BARRA DE HERRAMIENTAS SUPERIOR --- */
+.hbox {
+    -fx-spacing: 15;
+    -fx-alignment: center-left;
+}
+
+/* Botones de la barra superior */
+.hbox .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-border-color: rgba(255,255,255,0.3);
+    -fx-border-radius: 4;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.hbox .button:hover {
+    -fx-background-color: rgba(255,255,255,0.1);
+}
+
+/* --- SECCIONES (TITLED PANE) --- */
+/* Esta es la parte que divide Cliente, Vehículo y Orden como en tus fotos */
+.titled-pane {
+    -fx-animated: false;
+    -fx-text-fill: white;
+}
+
+.titled-pane > .title {
+    -fx-background-color: #34495e; /* Azul grisáceo oscuro profesional */
+    -fx-background-insets: 0;
+    -fx-padding: 8 12;
+}
+
+.titled-pane > .content {
+    -fx-background-color: white;
+    -fx-border-color: #dcdde1;
+    -fx-border-width: 0 1 1 1; /* Bordes solo a los costados y abajo */
+    -fx-padding: 15;
+}
+
+/* --- FORMULARIOS (LABELS Y INPUTS) --- */
+.label {
+    -fx-text-fill: #2f3640;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.text-field, .text-area {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 6;
+    -fx-text-fill: #2f3640;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #3498db; /* Azul al hacer clic */
+    -fx-border-width: 1.5;
+}
+
+/* --- BOTÓN DE ACCIÓN PRINCIPAL (VERDE) --- */
+#btn-orden {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+#btn-orden:hover {
+    -fx-background-color: #2ecc71;
+}
+
+#btn-orden:pressed {
+    -fx-background-color: #1e8449;
+}
+
+/* --- ESTILO PARA EL BUSCADOR (LUPA) --- */
+.button-search {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 3;
+}
